@@ -6,6 +6,7 @@
 
 
 **Information panel**: provides trainer information as well current batch information (Batch name, start date and end date).
-
+[[https://github.com/revaturelabs/BAM-Phoenix/wiki/images/info.png|alt=info]]
 
 **Batch progress panel**: provides progress by day completed, progress by subtopic completed and also it shows missed topics.
+[[https://github.com/revaturelabs/BAM-Phoenix/wiki/images/progress.png|alt=progress bar]]
