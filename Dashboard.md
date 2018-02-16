@@ -1,4 +1,4 @@
-**Dashboard** component it is the home page for Bam application. Logged in trainer will be provided with a dashboard that contain information about him and his current batch in progress. It has three panels welcome panel, information panel and batch progress panel.
+**Dashboard** component it is the home page for Bam application. Logged in trainer will be provided with a dashboard that contains information about him and his current batch in-progress. It has three panels welcome panel, information panel and batch progress panel.
 
 **Welcome panel**: provides a welcome message and current in progress batch name.
 
