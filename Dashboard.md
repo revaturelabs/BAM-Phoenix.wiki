@@ -2,7 +2,7 @@
 
 **Welcome panel**: provides a welcome message and current in progress batch name.
 
-[[https://github.com/revaturelabs/BAM-Phoenix.wiki.git/images/welcome.png|alt=welcome]]
+[[https://github.com/revaturelabs/BAM-Phoenix/wiki/images/welcome.png|alt=welcome]]
 
 
 **Information panel**: provides trainer information as well current batch information (Batch name, start date and end date).
