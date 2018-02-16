@@ -1,12 +1,12 @@
-**Dashboard** component it is the home page for Bam application. Logged in trainer will be provided with a dashboard that contains information about him and his current batch in-progress. It has three panels welcome panel, information panel and batch progress panel.
+The **Dashboard** component is the home page for the BAM application. Once logged in, the trainer will be provided with a dashboard that contains information about him and his current in-progress batch. This view has three panels: the welcome panel, the information panel and the batch progress panel.
 
-**Welcome panel**: provides a welcome message and current in progress batch name.
+**Welcome panel**: provides a welcome message and the current in-progress batch name.
 
 [[https://github.com/revaturelabs/BAM-Phoenix/wiki/images/welcome.png|alt=welcome]]
 
 
-**Information panel**: provides trainer information as well current batch information (Batch name, start date and end date).
+**Information panel**: provides the trainer information as well current batch information (Batch name, start date and end date).
 [[https://github.com/revaturelabs/BAM-Phoenix/wiki/images/info.png|alt=info]]
 
-**Batch progress panel**: provides progress by day completed, progress by subtopic completed and also it shows missed topics.
+**Batch progress panel**: provides progress by percentage of days completed, progress by percentage of subtopics completed, and a list of missed topics.
 [[https://github.com/revaturelabs/BAM-Phoenix/wiki/images/progress.png|alt=progress bar]]
