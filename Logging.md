@@ -16,4 +16,4 @@ Events are recorded using Spring AOP, handled by the ServiceAndControllerLogger 
 # Splunk
 Splunk is the log seraching and reporting application used to monitor, collect, and display the log directory. Events are logged as JSON, and Splunk will automatically parse events into a readable format. It will also extract keys from the JSON message, and the  user can search for this automatically.
 
-Splunk is currently installed on the same EC2 as BAM, and is accessible on port **8000** on the application's live url.
+Splunk is currently installed on the same EC2 as BAM, and is accessible on port **8000** on the EC2's live url.
