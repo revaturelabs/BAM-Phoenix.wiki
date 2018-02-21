@@ -1,1 +1,7 @@
-Information about the Curriculum Editor goes here
+The Curriculum Editor features three primary components: the week view, the subtopic pool, and the course structure view.
+
+The week view contains a list of subtopics for each of the five working days in a week.  These subtopics can be dragged to any day of that week, or across weeks.  Weeks can be added and deleted, as well as expanded or collapsed for easy viewing.  The weeks will be in read-only mode unless a new curriculum is being created.
+
+The subtopic pool contains several primary topics which, upon being clicked, expand to display a large number of subtopics related to that topic.  These subtopics can be dragged to any week in the weeks view.  Users also have the ability to create new topics and subtopics, and both can be searched through for quick curriculum creation.
+
+The course structure view displays all versions of a particular course type.  There is one and only one 'master' course, indicated by an orange diamond.  This master curriculum is currently the active curriculum, and cannot be changed or deleted until another curriculum is assigned the master role.  When a user wants to create a new curriculum, they make a copy of the master curriculum of the selected curriculum type, and after modifying the weeks to their liking they must save the curriculum as a new curriculum version.  Any currently selected curriculum can be exported to an Excel file.
