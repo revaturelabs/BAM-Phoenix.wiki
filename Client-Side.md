@@ -42,3 +42,4 @@ This is a basic example of the card layout in html. Use the grid system to adjus
 ````
 
 ### CSS Colors
+If the card layout format is used specifically in the BAM module, the colors and styling will automatically be adjusted to fit the janus-webapp. Specifically because of the `::ng-deep` used in the css file, these can be overrided in the child component.
