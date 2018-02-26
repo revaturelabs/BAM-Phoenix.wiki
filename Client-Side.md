@@ -58,3 +58,6 @@ Color references in `bam.component.css`:
 }
 ````
 Change these colors to reflect changes in all of the BAM module. In order to use these colors in a component of BAM, reference them like `background-color: var(--orange);`. Now any changes made to the color will also reflect on to the component.
+
+## Additional Information
+Please note that the janus-webapp utilizes Font Awesome version 4. The 1712-Steve batch wanted to upgrade this to version 5. However, this broke many icons within the Caliber module. We were unable to upgrade to font awesome 5 and update any of the Caliber icons due to time restrictions and kept it at version 4.
