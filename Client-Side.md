@@ -4,10 +4,10 @@ Previous iterations of BAM Phoenix utilized this repo to house both the API as w
 
 ## Libraries and Modules added into janus-webapp
 - PrimeNG v4.3.0
- - CalendarModule
- - DragDropModule
- - OverlayPanelModule
- - ScheduleModule
+  - CalendarModule
+  - DragDropModule
+  - OverlayPanelModule
+  - ScheduleModule
 - NgxPagination v3.0.3
 
 The PrimeNG Library *must* stay are version 4.3.0. This is important because the janus-webapp is using angular 4 instead of 5.
