@@ -10,4 +10,4 @@ Previous iterations of BAM Phoenix utilized this repo to house both the API as w
   - ScheduleModule
 - NgxPagination v3.0.3
 
-The PrimeNG Library *must* stay are version 4.3.0. This is important because the janus-webapp is using angular 4 instead of 5.
+The PrimeNG Library **required** to stay at version 4.3.0. The janus-webapp uses Angular 4 the newest version of PrimeNG Utilizes Angular 5. You may version up once janus-webapp has been upgraded to Angular 5.
