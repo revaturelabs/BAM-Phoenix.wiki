@@ -27,7 +27,7 @@ This is the card used in BAM.
 
 ### Cards in Twitter Bootstrap 4
 
-This is a basic example of the card layout in html. Please consult [Twitter Bootstrap 4 Documentation](https://getbootstrap.com/docs/4.0/components/card/) for additional information.
+This is a basic example of the card layout in html. Use the grid system to adjust the size of the card. Please consult [Twitter Bootstrap 4 Documentation](https://getbootstrap.com/docs/4.0/components/card/) for additional information.
 ````
 <div class="card">
   <div class="card-header">
@@ -40,3 +40,5 @@ This is a basic example of the card layout in html. Please consult [Twitter Boot
   </div>
 </div>
 ````
+
+### CSS Colors
