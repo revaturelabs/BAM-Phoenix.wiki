@@ -5,8 +5,10 @@ Initially the BAM Phoenix API and AngularJS was one repository. In the 1712-Stev
 
 As of February 26, 2018; There is no production ready BAM available. The 1712-Steve batch did have a running development deployment. 
 
-The API is located at this address (if still available): 
+The API is located at this address (if still available):
+
 `http://18.219.59.193:9001/api/v1`
 
 The Angular portion is located at this address (if still available):
+
 `http://18.219.59.193:8088/#/Bam/home`
