@@ -4,7 +4,7 @@ Previous iterations of BAM Phoenix utilized this repo to house both the API as w
 
 ## Location of BAM Angular 4
 
-The BAM Angular 4 portion is located in the [janus-webapp](https://github.com/revaturelabs/janus-webapp) repo. If it was not merged into master branch of the janus-webapp, it is on the 1712-bam-master branch.
+The BAM Angular 4 portion is located in the [janus-webapp](https://github.com/revaturelabs/janus-webapp) repo. If it was not merged into master branch of the janus-webapp, it is on the `1712-bam-master` branch.
 
 ## Additional Libraries and Modules
 - PrimeNG v4.3.0
@@ -17,4 +17,4 @@ The BAM Angular 4 portion is located in the [janus-webapp](https://github.com/re
 The PrimeNG library is **required** to stay at version 4.3.0 because the janus-webapp utilizes Angular 4. The most recent version of PrimeNG utilizes Angular 5. You may version up once janus-webapp has been upgraded to Angular 5.
 
 ## CSS Styles
-The current janus-webapp uses panels to achieve its 
+The current janus-webapp uses panels for styling. 
