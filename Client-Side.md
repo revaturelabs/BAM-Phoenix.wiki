@@ -19,6 +19,24 @@ The PrimeNG library is **required** to stay at version 4.3.0 because the janus-w
 ## CSS Styles
 The current janus-webapp uses panels for styling. This has been removed on Twitter Bootstrap v4 in favor of cards. Which achieve a very similar styling of janus-webapp's panels. 
  
+This was taken from Caliber's panels.
 ![panel](images/panel.png)
 
+This is the card used in BAM.
 ![card](images/card.png)
+
+### Cards in Twitter Bootstrap 4
+
+This is a basic example of the card layout in html. Please consult [Twitter Bootstrap 4 Documentation](https://getbootstrap.com/docs/4.0/components/card/) for additional information.
+````
+<div class="card">
+  <div class="card-header">
+    Featured
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Special title treatment</h5>
+    <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+````
