@@ -42,4 +42,19 @@ This is a basic example of the card layout in html. Use the grid system to adjus
 ````
 
 ### CSS Colors
-If the card layout format is used specifically in the BAM module, the colors and styling will automatically be adjusted to fit the janus-webapp. Specifically because of the `::ng-deep` used in the css file, these can be overrided in the child component.
+If the card layout format is used specifically in the BAM module, the colors and styling will automatically be adjusted to fit the janus-webapp. If any changes need to be made with the colors or specifically to the entire bam module. I recommend doing so in the `bam.component.css` file. All colors used in the bam module can be found in this file.
+
+Color references in `bam.component.css`:
+````
+ ::ng-deep :root {
+	/*** Primary Colors ***/ 
+	--orange: #F26925; 
+	--white: #FFFFF; 
+	--dark-grey: #474C55;
+	/*** Secondary Colors ***/ 
+	--blue: #72A4C2; 
+	--yellow: #FCB414; 
+	--light-grey: #B9B9BA;
+}
+````
+Change these colors to reflect changes in all of the BAM module. In order to use these colors in a component of BAM, reference them like `background-color: var(--orange);`. Now any changes made to the color will also reflect on to the component.
