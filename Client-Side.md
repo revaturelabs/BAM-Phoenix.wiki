@@ -17,4 +17,8 @@ The BAM Angular 4 portion is located in the [janus-webapp](https://github.com/re
 The PrimeNG library is **required** to stay at version 4.3.0 because the janus-webapp utilizes Angular 4. The most recent version of PrimeNG utilizes Angular 5. You may version up once janus-webapp has been upgraded to Angular 5.
 
 ## CSS Styles
-The current janus-webapp uses panels for styling. 
+The current janus-webapp uses panels for styling. This has been removed on Twitter Bootstrap v4 in favor of cards. Which achieve a very similar styling of panels. 
+ 
+Panel Image ....
+
+Card Image ....
