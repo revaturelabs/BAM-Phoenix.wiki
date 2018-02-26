@@ -3,7 +3,7 @@ Initially the BAM Phoenix API and AngularJS was one repository. In the 1712-Stev
 
 Here is a diagram of our pipeline. Note that with two different project, there are two different jobs but both utilize the same pipeline. 
 
-![DevOps Pipeline](images/pipeline.png)
+![pipeline](images/pipeline.png)
 
 ## Continous Integration
 ...
