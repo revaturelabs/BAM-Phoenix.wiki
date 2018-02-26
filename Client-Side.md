@@ -6,7 +6,7 @@ Previous iterations of BAM Phoenix utilized this repo to house both the API as w
 
 The BAM Angular 4 portion is located in the [janus-webapp](https://github.com/revaturelabs/janus-webapp) repo. If it was not merged into master branch of the janus-webapp, it is on the 1712-bam-master branch.
 
-## Libraries and Modules added into janus-webapp
+## Additional Libraries and Modules
 - PrimeNG v4.3.0
   - CalendarModule
   - DragDropModule
