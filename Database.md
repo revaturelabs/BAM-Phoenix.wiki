@@ -2,8 +2,8 @@
 
 ## SQL
 
-Download [BamProd.sql](sql/) file.
-Download [BamProd RevaBam2017.sql]() file.
+Download [BamProd.sql](sql/BamProd.sql) file.
+Download [BamProd RevaBam2017.sql](sql/BamProdRevabam2017.sql) file.
 
 ### BamProd.sql
 ````
