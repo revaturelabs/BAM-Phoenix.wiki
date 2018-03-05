@@ -1,1 +1,2 @@
 # BAM
+![Architecture](images/architecture)
