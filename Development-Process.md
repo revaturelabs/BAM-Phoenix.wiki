@@ -4,3 +4,6 @@ Discuss general project organization, discuss the three initial teams (dashboard
 
 
 ## Git Process
+### Useful Commands
+Show Commit Structure: `git log --graph --decorate --pretty=oneline --abbrev-commit`
+ - Press `q` to quit viewing it.
