@@ -15,6 +15,14 @@ The C.D. allows us to interact with our application. Both the API and the Angula
 
 As of February 26, 2018, there were approximately 40 API deployments and 20 Angular deployments.
 
+## Jenkins
+
+Url: http://34.238.156.119:8080/
+
+User: 1712-steve
+
+Pwd: ***
+
 # Production
 
 As of February 26, 2018; There is no production ready BAM available. The 1712-Steve batch did have a running development deployment. 

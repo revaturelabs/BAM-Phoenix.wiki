@@ -1,3 +1,2 @@
-# BAM - API
-
-# BAM - Angular
+# BAM
+![Architecture](images/architecture)
