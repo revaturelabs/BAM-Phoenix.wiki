@@ -2,6 +2,8 @@
 
 ## Specification
 
+
+
 ## SQL
 Note: This file was removed in the 1712-bam-dev and 1712-bam-master branch. The file is now located here for backup purposes.
 
