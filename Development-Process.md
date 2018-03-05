@@ -21,3 +21,9 @@ Show Commit Structure: `git log --graph --decorate --pretty=oneline --abbrev-com
 5. No Sysouts
 6. No Unnecessary Comments
     - Commented code that is no longer in use.
+### Angular Guides
+
+1. Components should belong in the components folder. Pipes should belong in the pipes folder. etc.
+    - Folders should be kebab cased.
+    - Services should belong in the services folder.
+
