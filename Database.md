@@ -1,5 +1,7 @@
 # Database Information
 
+## Specification
+
 ## SQL
 Note: This file was removed in the 1712-bam-dev and 1712-bam-master branch. The file is now located here for backup purposes.
 
@@ -234,7 +236,3 @@ CREATE TABLE CURRICULUM_SUBTOPIC (
 );
 
 ````
-
-Information about the Database goes here.
-
-Discuss how we inherited the database, but had to edit the API in order to access it the way we want.
