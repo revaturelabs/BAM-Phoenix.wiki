@@ -1,3 +1,1 @@
-# BAM - API
-
-# BAM - Angular
+# BAM
