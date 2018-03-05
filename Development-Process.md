@@ -20,4 +20,4 @@ Show Commit Structure: `git log --graph --decorate --pretty=oneline --abbrev-com
     - Imported from the previous iteration.
 5. No Sysouts
 6. No Unnecessary Comments
-    - Commented Code, no longer in use.
+    - Commented code that is no longer in use.
