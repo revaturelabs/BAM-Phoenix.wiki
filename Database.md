@@ -2,6 +2,13 @@
 
 ## Specification
 
+Type: Oracle 10g RDS
+Host: bamprod.cvoui7q38caj.us-east-2.rds.amazonaws.com
+SID: ORCL
+Port: 1521
+User: bamproduer
+Pwd: Revabam2017
+
 
 
 ## SQL
