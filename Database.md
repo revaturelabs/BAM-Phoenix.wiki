@@ -4,13 +4,11 @@
 
 Type: Oracle 10g RDS
 
-Host: bamprod.cvoui7q38caj.us-east-2.rds.amazonaws.com \n
-SID: ORCL \n
-Port: 1521 \n 
-User: bamproduer \n
-Pwd: Revabam2017 \n
-
-
+Host: bamprod.cvoui7q38caj.us-east-2.rds.amazonaws.com <br>
+SID: ORCL <br>
+Port: 1521 <br>
+User: bamproduer <br>
+Pwd: Revabam2017
 
 ## SQL
 Note: This file was removed in the 1712-bam-dev and 1712-bam-master branch. The file is now located here for backup purposes.
