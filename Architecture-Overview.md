@@ -1,2 +1,2 @@
 # BAM
-![Architecture](images/architecture)
+![Architecture](images/architecture.png)
