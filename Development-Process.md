@@ -24,10 +24,6 @@ Show Commit Structure: `git log --graph --decorate --pretty=oneline --abbrev-com
 ### Angular Guides
 
 1. Angular docs
-    - 
-````
-Test
-```` 
 1. Files Folders
     - Folders should be kebabcase.
     - Components should be in the bam/components folder.
