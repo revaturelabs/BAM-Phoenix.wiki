@@ -31,3 +31,13 @@ Show Commit Structure: `git log --graph --decorate --pretty=oneline --abbrev-com
 2. Java style naming conventions.
 3. Routes are lowercase.
 
+#### Additional Info.
+
+When building into production their will be other errors that come up. Here are some of the most commons ones to check with the git process:
+
+1. The import library is case-sensitive. Ex: `import { Observable } from 'rxjs/Observable'`.
+    - The `O` in `'rxjs/Observable'` must be capitalized.
+    - However, `import { of } from 'rxjs/observable/of'`, the `o` here must be lowercase.
+2. The state or field should be public in the ts file if it is being used in the html file.
+
+
