@@ -23,7 +23,11 @@ Show Commit Structure: `git log --graph --decorate --pretty=oneline --abbrev-com
     - Commented code that is no longer in use.
 ### Angular Guides
 
-1. Components should belong in the components folder. Pipes should belong in the pipes folder. etc.
-    - Folders should be kebab cased.
-    - Services should belong in the services folder.
+1. Files Folders
+    - Folders should be kebabcase.
+    - Components should be in the bam/components folder.
+    - Services should be in the bam/services folder.
+    - Models should be in the bam/models folder.
+2. Java style naming conventions.
+3. Routes are lowercase.
 
